@@ -4,6 +4,32 @@ binden  verticaal horizontaal afwisselen 1,3,5,9,17 sections.. geeft Keltisch ve
 
 . cement.. verf.. 
 
+Kulmala
+Ah, dat is een ander uitgangspunt. We vertalen dus niet de huisnaam Kulmala, maar de betekenis: **Welkom op de hoek!**
+
+Dit zijn de vertalingen:
+
+| Taal               | Begroeting              |
+| ------------------ | ----------------------- |
+| Fins               | Tervetuloa kulmalle!    |
+| Nederlands         | Welkom op de hoek!      |
+| Engels             | Welcome to the corner!  |
+| Duits              | Willkommen an der Ecke! |
+| Frans              | Bienvenue au coin !     |
+| Japans             | 角へようこそ！                 |
+| Bulgaars           | Добре дошли на ъгъла!   |
+| Latijn             | Salvete ad angulum!     |
+| Grieks             | Καλώς ήρθατε στη γωνία! |
+| Baskisch (Euskara) | Ongi etorri izkinara!   |
+
+En dan zou ik de naam bovenaan laten staan:
+
+**KULMALA**
+
+Daaronder de tien begroetingen.
+
+Een klein taalkundig detail: in het Duits is *an der Ecke* correct, niet *auf die Ecke*. De Duitse naamval verandert hier dus mee met de betekenis.
+
 Tervetuloa Kulmalaan!
 Welkom in Kulmala!
 Welcome to Kulmala!
